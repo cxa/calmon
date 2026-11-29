@@ -5,6 +5,21 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261129.0</title>
+      <pubDate>Sun, 29 Nov 2026 18:14:04 +0800</pubDate>
+      <sparkle:version>2611.29.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261129.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- The tab bar and Pin Deck now follow the Dock icon you choose in ChatGPT (Codex) and cmux. Changes appear without restarting Calmon.
+
+## 中文
+
+- 标签栏和 Pin Deck 现在会跟随你在 ChatGPT（Codex）和 cmux 中选择的 Dock 图标，切换图标后无需重启 Calmon。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261129.0/calmon-beta.20261129.0.dmg" length="10026093" type="application/octet-stream" sparkle:edSignature="Qp6pJh8eEZJ/pf9gUYOL4+iM8uFXiaHCYaCm99oSohnKMcN9FrRaLCbdHK2vYfCtiVuLH7I4vdCpAMrGBrGyCQ==" />
+    </item>
+    <item>
       <title>Calmon beta.20261126.0</title>
       <pubDate>Thu, 26 Nov 2026 11:30:34 +0800</pubDate>
       <sparkle:version>2611.26.0</sparkle:version>
@@ -65,23 +80,6 @@
 - 修复由其他应用打开的新窗口加入同一应用窗口组后，焦点回到旧窗口的问题。
 - 后台创建的窗口不会抢焦点，后续主动选择的窗口仍会优先聚焦。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261115.0/calmon-beta.20261115.0.dmg" length="10016738" type="application/octet-stream" sparkle:edSignature="WyG/O+QkaMRReQ+/PsyZJkh8eskyXURRgNpLC9dQPuUQgYrvGTKbsqKosS662kuZlQNEq+KYemVzssjOXUHmBw==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261113.0</title>
-      <pubDate>Sat, 14 Nov 2026 15:30:06 +0800</pubDate>
-      <sparkle:version>2611.13.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261113.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- Improved responsiveness when selecting window icons.
-- Fixed some missed window selections when an app briefly stopped responding.
-
-## 中文
-
-- 改善点击窗口图标时的响应速度。
-- 修复应用短暂无响应时，部分窗口选择请求未能完成的问题。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261113.0/calmon-beta.20261113.0.dmg" length="10001313" type="application/octet-stream" sparkle:edSignature="2op4YQgrsVD6+Abw8+dSxVmBwt3OoYNYOArM1wr9oYou2EcqeW2Hk1JcE4RNZ4VCd1SiJtsWSwuP0KwWZQ/rDg==" />
     </item>
   </channel>
 </rss>

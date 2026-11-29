@@ -1,5 +1,15 @@
 # Release Notes
 
+## beta.20261129.0
+
+## English
+
+- The tab bar and Pin Deck now follow the Dock icon you choose in ChatGPT (Codex) and cmux. Changes appear without restarting Calmon.
+
+## 中文
+
+- 标签栏和 Pin Deck 现在会跟随你在 ChatGPT（Codex）和 cmux 中选择的 Dock 图标，切换图标后无需重启 Calmon。
+
 ## beta.20261126.0
 
 ## English
