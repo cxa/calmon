@@ -1,5 +1,17 @@
 # Release Notes
 
+## beta.20261130.0
+
+## English
+
+- The tab bar and Pin Deck now follow custom Dock icons in Rex, Ghostty, Arc, kitty, and Obsidian. Awhile Read icon changes sync when you use a version of Awhile Read that supports Calmon.
+- Calendar shows today’s date, and Fantastical does too when its icon is set to show the date. Clock shows the current time.
+
+## 中文
+
+- 标签栏和 Pin Deck 现在支持 Rex、Ghostty、Arc、kitty 和 Obsidian 的自定义 Dock 图标。使用支持 Calmon 同步的 Awhile Read 版本时，切换图标也会同步。
+- 日历图标显示当天日期；Fantastical 启用图标日期后也会显示当天日期。时钟图标显示当前时间。
+
 ## beta.20261129.0
 
 ## English

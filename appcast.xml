@@ -5,6 +5,23 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261130.0</title>
+      <pubDate>Mon, 30 Nov 2026 01:00:50 +0800</pubDate>
+      <sparkle:version>2611.30.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261130.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- The tab bar and Pin Deck now follow custom Dock icons in Rex, Ghostty, Arc, kitty, and Obsidian. Awhile Read icon changes sync when you use a version of Awhile Read that supports Calmon.
+- Calendar shows today’s date, and Fantastical does too when its icon is set to show the date. Clock shows the current time.
+
+## 中文
+
+- 标签栏和 Pin Deck 现在支持 Rex、Ghostty、Arc、kitty 和 Obsidian 的自定义 Dock 图标。使用支持 Calmon 同步的 Awhile Read 版本时，切换图标也会同步。
+- 日历图标显示当天日期；Fantastical 启用图标日期后也会显示当天日期。时钟图标显示当前时间。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261130.0/calmon-beta.20261130.0.dmg" length="10107079" type="application/octet-stream" sparkle:edSignature="N/3+2H9U3yBSw2QYX1bY9/yzxP1aB+YJ33B5fG9Hz1+KR2XKWMMGAEVUeGaLHsTEQPM9z/MzqJ3UsRuZqiVtCw==" />
+    </item>
+    <item>
       <title>Calmon beta.20261129.0</title>
       <pubDate>Sun, 29 Nov 2026 18:14:04 +0800</pubDate>
       <sparkle:version>2611.29.0</sparkle:version>
@@ -63,23 +80,6 @@
 
 - 修复目标窗口有弹窗时，点击标签栏图标切过去后可能跳回原窗口的问题。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261123.0/calmon-beta.20261123.0.dmg" length="10007116" type="application/octet-stream" sparkle:edSignature="ZUkzldtLO2KLWPJ6cCzJCRR9bh0bov7KPe5fNNaid6kMhM73XfE9CUDW+xrcV/hj1ctlCMvijvsNJKG7oReGAA==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261115.0</title>
-      <pubDate>Sun, 15 Nov 2026 14:01:03 +0800</pubDate>
-      <sparkle:version>2611.15.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261115.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- Fixed new windows opened by another app losing focus to an older window in the same app stack.
-- Background windows stay in the background, and your next window selection takes priority.
-
-## 中文
-
-- 修复由其他应用打开的新窗口加入同一应用窗口组后，焦点回到旧窗口的问题。
-- 后台创建的窗口不会抢焦点，后续主动选择的窗口仍会优先聚焦。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261115.0/calmon-beta.20261115.0.dmg" length="10016738" type="application/octet-stream" sparkle:edSignature="WyG/O+QkaMRReQ+/PsyZJkh8eskyXURRgNpLC9dQPuUQgYrvGTKbsqKosS662kuZlQNEq+KYemVzssjOXUHmBw==" />
     </item>
   </channel>
 </rss>
