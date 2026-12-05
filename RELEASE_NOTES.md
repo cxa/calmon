@@ -1,5 +1,15 @@
 # Release Notes
 
+## beta.20261205.0
+
+## English
+
+- Fixed an issue where the tab bar and Pin Deck showed dark app icons at night while the Dock still showed light icons. They now use the same light or dark icon style as the Dock.
+
+## 中文
+
+- 修复了夜间 Dock 仍显示浅色图标时，标签栏和 Pin Deck 却显示深色应用图标的问题。现在两处的图标亮暗会跟 Dock 保持一致。
+
 ## beta.20261130.0
 
 ## English

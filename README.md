@@ -6,7 +6,7 @@ Free during beta. A scrolling tiling window manager for macOS 26 or later. Calmo
 
 Beta · [Release notes](RELEASE_NOTES.md)
 
-Download [calmon-beta.20261130.0.dmg](https://github.com/cxa/calmon/releases/download/vbeta.20261130.0/calmon-beta.20261130.0.dmg) (SHA-256: `2af3e413d872e52f3a0e71d70c7c4c5cc7f3780852534fa334a6b5af9b0727b5`). Move Calmon to Applications, open it, and follow Getting Started to allow Accessibility access. Check for Updates in the menu bar keeps direct downloads current.
+Download [calmon-beta.20261205.0.dmg](https://github.com/cxa/calmon/releases/download/vbeta.20261205.0/calmon-beta.20261205.0.dmg) (SHA-256: `bc9d3859f3e11db418d2149c9ac2b2bbc412b05e2258b08fde4a33b7dd78aa81`). Move Calmon to Applications, open it, and follow Getting Started to allow Accessibility access. Check for Updates in the menu bar keeps direct downloads current.
 
 ```sh
 brew tap cxa/calmon https://github.com/cxa/calmon.git
@@ -23,6 +23,6 @@ Calmon 是适用于 macOS 26 及以上版本的滚动平铺窗口管理器。Cal
 
 Beta 测试版 · [更新记录](RELEASE_NOTES.md)
 
-下载 [calmon-beta.20261130.0.dmg](https://github.com/cxa/calmon/releases/download/vbeta.20261130.0/calmon-beta.20261130.0.dmg)（SHA-256：`2af3e413d872e52f3a0e71d70c7c4c5cc7f3780852534fa334a6b5af9b0727b5`），移入“应用程序”后打开，按首次引导开启辅助功能权限。从菜单栏检查更新即可获取后续版本。
+下载 [calmon-beta.20261205.0.dmg](https://github.com/cxa/calmon/releases/download/vbeta.20261205.0/calmon-beta.20261205.0.dmg)（SHA-256：`bc9d3859f3e11db418d2149c9ac2b2bbc412b05e2258b08fde4a33b7dd78aa81`），移入“应用程序”后打开，按首次引导开启辅助功能权限。从菜单栏检查更新即可获取后续版本。
 
 [网站与演示](https://lazyapps.com/calmon/zh-Hans/)
