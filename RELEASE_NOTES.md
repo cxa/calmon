@@ -1,5 +1,15 @@
 # Release Notes
 
+## beta.20261206.0
+
+## English
+
+- Fixed a crash that could occur when Calmon refreshed calendar icons at midnight.
+
+## 中文
+
+- 修复了 Calmon 在午夜刷新日历图标时可能崩溃的问题。
+
 ## beta.20261205.0
 
 ## English

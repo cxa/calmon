@@ -5,6 +5,21 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261206.0</title>
+      <pubDate>Sun, 06 Dec 2026 02:14:01 +0800</pubDate>
+      <sparkle:version>2612.6.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261206.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- Fixed a crash that could occur when Calmon refreshed calendar icons at midnight.
+
+## 中文
+
+- 修复了 Calmon 在午夜刷新日历图标时可能崩溃的问题。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261206.0/calmon-beta.20261206.0.dmg" length="10111927" type="application/octet-stream" sparkle:edSignature="8K1jXlFN4gr8UhFcoP7dk+01T+GoTxTZg9UO0Y+B1dEJQNufl1+CPHEiZeEXYgU0LouBMaNKWveQhsZ2MjsrAQ==" />
+    </item>
+    <item>
       <title>Calmon beta.20261205.0</title>
       <pubDate>Sat, 05 Dec 2026 20:43:52 +0800</pubDate>
       <sparkle:version>2612.5.0</sparkle:version>
@@ -65,21 +80,6 @@
 
 - 修复点击标签栏中的应用图标后，应用响应较慢时可能切回原窗口的问题。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261126.0/calmon-beta.20261126.0.dmg" length="10022624" type="application/octet-stream" sparkle:edSignature="+btAtHa2YQVvM0mITYiTFMkwXVDPRYf11ZvsVto5jYlXeoDLUxCDK/2/SRTing13unNqrz7OD36/5qlNVOiGDg==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261124.0</title>
-      <pubDate>Tue, 24 Nov 2026 12:49:48 +0800</pubDate>
-      <sparkle:version>2611.24.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261124.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- Fixed Accessibility setup on macOS 27.3. Calmon opens System &amp; App Protection Override, where you can click + to add it.
-
-## 中文
-
-- 修复 macOS 27.3 上的辅助功能授权流程。Calmon 会打开系统设置里的权限面板，点击「+」即可添加。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261124.0/calmon-beta.20261124.0.dmg" length="10021504" type="application/octet-stream" sparkle:edSignature="C1/jZ1fBsIC9ug8uEvE66ju/n1NSxTOknPlB79uk9NC0vB7ytZ7pPzUsWb0VxEqUGOm78KWGrcG9wh6eAYN6AQ==" />
     </item>
   </channel>
 </rss>
