@@ -5,6 +5,23 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261207.0</title>
+      <pubDate>Mon, 07 Dec 2026 17:01:21 +0800</pubDate>
+      <sparkle:version>2612.7.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261207.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- Switching to an unresponsive app now brings the app forward. When it responds again, Calmon brings the selected window into view.
+- If Calmon can’t bring a window into view, a brief message above the tab bar tells you which app is affected.
+
+## 中文
+
+- 切换到无响应的应用时，Calmon 会先切到该应用，等它恢复响应后再把选中的窗口移回可见区域。
+- 窗口移不回可见区域时，标签栏上方会短暂显示提示，告诉你是哪个应用。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261207.0/calmon-beta.20261207.0.dmg" length="10150627" type="application/octet-stream" sparkle:edSignature="814774XCX5V/gDynJgZEHIoMtb2KKmqYb3Y1OFgy9Zydqm1IHQmnfdfZ5F0WaI2GAGGniqJR3v92yjVIY1LUAA==" />
+    </item>
+    <item>
       <title>Calmon beta.20261206.0</title>
       <pubDate>Sun, 06 Dec 2026 02:14:01 +0800</pubDate>
       <sparkle:version>2612.6.0</sparkle:version>
@@ -65,21 +82,6 @@
 
 - 标签栏和 Pin Deck 现在会跟随你在 ChatGPT（Codex）和 cmux 中选择的 Dock 图标，切换图标后无需重启 Calmon。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261129.0/calmon-beta.20261129.0.dmg" length="10026093" type="application/octet-stream" sparkle:edSignature="Qp6pJh8eEZJ/pf9gUYOL4+iM8uFXiaHCYaCm99oSohnKMcN9FrRaLCbdHK2vYfCtiVuLH7I4vdCpAMrGBrGyCQ==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261126.0</title>
-      <pubDate>Thu, 26 Nov 2026 11:30:34 +0800</pubDate>
-      <sparkle:version>2611.26.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261126.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- Fixed an issue where clicking an app icon in the tab bar could switch back to the previous window if the selected app was slow to respond.
-
-## 中文
-
-- 修复点击标签栏中的应用图标后，应用响应较慢时可能切回原窗口的问题。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261126.0/calmon-beta.20261126.0.dmg" length="10022624" type="application/octet-stream" sparkle:edSignature="+btAtHa2YQVvM0mITYiTFMkwXVDPRYf11ZvsVto5jYlXeoDLUxCDK/2/SRTing13unNqrz7OD36/5qlNVOiGDg==" />
     </item>
   </channel>
 </rss>

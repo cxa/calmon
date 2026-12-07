@@ -1,5 +1,17 @@
 # Release Notes
 
+## beta.20261207.0
+
+## English
+
+- Switching to an unresponsive app now brings the app forward. When it responds again, Calmon brings the selected window into view.
+- If Calmon can’t bring a window into view, a brief message above the tab bar tells you which app is affected.
+
+## 中文
+
+- 切换到无响应的应用时，Calmon 会先切到该应用，等它恢复响应后再把选中的窗口移回可见区域。
+- 窗口移不回可见区域时，标签栏上方会短暂显示提示，告诉你是哪个应用。
+
 ## beta.20261206.0
 
 ## English

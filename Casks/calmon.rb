@@ -1,6 +1,6 @@
 cask "calmon" do
-  version "beta.20261206.0"
-  sha256 "f4fc5b0cb18adce3fe407d28f3b094a77a60f89270c7392a94ea751e807dd85f"
+  version "beta.20261207.0"
+  sha256 "32cc6425db23c8331d205e2c7f2c57a11968644d9803e2a6ad1a8361522e15af"
 
   url "https://github.com/cxa/calmon/releases/download/v#{version}/calmon-#{version}.dmg"
   name "Calmon"
