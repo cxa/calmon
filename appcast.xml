@@ -5,6 +5,23 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261207.1</title>
+      <pubDate>Mon, 07 Dec 2026 23:40:18 +0800</pubDate>
+      <sparkle:version>2612.7.1</sparkle:version>
+      <sparkle:shortVersionString>beta.20261207.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- Command–grave accent now cycles through windows from multiple instances of the same app.
+- Fixed focus jumping back to an older window when you switch apps or open a new window in a stack.
+
+## 中文
+
+- 同一应用运行多个实例时，可以用 Command 加反引号键在这些窗口之间切换。
+- 修复了切换应用或在堆叠中打开新窗口时，焦点可能跳回旧窗口的问题。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261207.1/calmon-beta.20261207.1.dmg" length="10161586" type="application/octet-stream" sparkle:edSignature="sTkikAvA5UeDFektCAZcMtHLXNtXs8madDZklgmHFDhqhXFzEv0N6elrjXzd/autia2YxQkn4eofPbziZQ5WAg==" />
+    </item>
+    <item>
       <title>Calmon beta.20261207.0</title>
       <pubDate>Mon, 07 Dec 2026 17:01:21 +0800</pubDate>
       <sparkle:version>2612.7.0</sparkle:version>
@@ -67,21 +84,6 @@
 - 标签栏和 Pin Deck 现在支持 Rex、Ghostty、Arc、kitty 和 Obsidian 的自定义 Dock 图标。使用支持 Calmon 同步的 Awhile Read 版本时，切换图标也会同步。
 - 日历图标显示当天日期；Fantastical 启用图标日期后也会显示当天日期。时钟图标显示当前时间。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261130.0/calmon-beta.20261130.0.dmg" length="10107079" type="application/octet-stream" sparkle:edSignature="N/3+2H9U3yBSw2QYX1bY9/yzxP1aB+YJ33B5fG9Hz1+KR2XKWMMGAEVUeGaLHsTEQPM9z/MzqJ3UsRuZqiVtCw==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261129.0</title>
-      <pubDate>Sun, 29 Nov 2026 18:14:04 +0800</pubDate>
-      <sparkle:version>2611.29.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261129.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- The tab bar and Pin Deck now follow the Dock icon you choose in ChatGPT (Codex) and cmux. Changes appear without restarting Calmon.
-
-## 中文
-
-- 标签栏和 Pin Deck 现在会跟随你在 ChatGPT（Codex）和 cmux 中选择的 Dock 图标，切换图标后无需重启 Calmon。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261129.0/calmon-beta.20261129.0.dmg" length="10026093" type="application/octet-stream" sparkle:edSignature="Qp6pJh8eEZJ/pf9gUYOL4+iM8uFXiaHCYaCm99oSohnKMcN9FrRaLCbdHK2vYfCtiVuLH7I4vdCpAMrGBrGyCQ==" />
     </item>
   </channel>
 </rss>

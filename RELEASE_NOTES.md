@@ -1,5 +1,17 @@
 # Release Notes
 
+## beta.20261207.1
+
+## English
+
+- Command–grave accent now cycles through windows from multiple instances of the same app.
+- Fixed focus jumping back to an older window when you switch apps or open a new window in a stack.
+
+## 中文
+
+- 同一应用运行多个实例时，可以用 Command 加反引号键在这些窗口之间切换。
+- 修复了切换应用或在堆叠中打开新窗口时，焦点可能跳回旧窗口的问题。
+
 ## beta.20261207.0
 
 ## English
