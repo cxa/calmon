@@ -5,6 +5,23 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261212.0</title>
+      <pubDate>Sat, 12 Dec 2026 01:48:31 +0800</pubDate>
+      <sparkle:version>2612.12.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261212.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- Improved responsiveness when switching windows, clicking tab bar icons, and animating layouts across multiple apps.
+- Reduced delays when another app is busy while focusing or moving windows.
+
+## 中文
+
+- 提升了跨应用切换窗口、点击标签栏图标与布局动画的响应速度。
+- 减少了其他应用繁忙时切换焦点或移动窗口的卡顿与延迟。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261212.0/calmon-beta.20261212.0.dmg" length="10279594" type="application/octet-stream" sparkle:edSignature="CWGgnCurIubmnJPRb6QIbtKTUhNQDaCYCtxawdw+0oX4mzQwQp4HzL6w8nJ4RqJsnSt2cB+TVllLkd1I89SMBg==" />
+    </item>
+    <item>
       <title>Calmon beta.20261207.1</title>
       <pubDate>Mon, 07 Dec 2026 23:40:18 +0800</pubDate>
       <sparkle:version>2612.7.1</sparkle:version>
@@ -67,23 +84,6 @@
 
 - 修复了夜间 Dock 仍显示浅色图标时，标签栏和 Pin Deck 却显示深色应用图标的问题。现在两处的图标亮暗会跟 Dock 保持一致。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261205.0/calmon-beta.20261205.0.dmg" length="10108853" type="application/octet-stream" sparkle:edSignature="yguUiOZMBLaMLsSt+fqwtahSACNvW7DJevXh3xGuOZC69mOylKpL/x+ybx9Ex5/08h0saIeVTHh9ZP+UtzRcAw==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261130.0</title>
-      <pubDate>Mon, 30 Nov 2026 01:00:50 +0800</pubDate>
-      <sparkle:version>2611.30.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261130.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- The tab bar and Pin Deck now follow custom Dock icons in Rex, Ghostty, Arc, kitty, and Obsidian. Awhile Read icon changes sync when you use a version of Awhile Read that supports Calmon.
-- Calendar shows today’s date, and Fantastical does too when its icon is set to show the date. Clock shows the current time.
-
-## 中文
-
-- 标签栏和 Pin Deck 现在支持 Rex、Ghostty、Arc、kitty 和 Obsidian 的自定义 Dock 图标。使用支持 Calmon 同步的 Awhile Read 版本时，切换图标也会同步。
-- 日历图标显示当天日期；Fantastical 启用图标日期后也会显示当天日期。时钟图标显示当前时间。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261130.0/calmon-beta.20261130.0.dmg" length="10107079" type="application/octet-stream" sparkle:edSignature="N/3+2H9U3yBSw2QYX1bY9/yzxP1aB+YJ33B5fG9Hz1+KR2XKWMMGAEVUeGaLHsTEQPM9z/MzqJ3UsRuZqiVtCw==" />
     </item>
   </channel>
 </rss>

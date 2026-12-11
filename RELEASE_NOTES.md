@@ -1,5 +1,17 @@
 # Release Notes
 
+## beta.20261212.0
+
+## English
+
+- Improved responsiveness when switching windows, clicking tab bar icons, and animating layouts across multiple apps.
+- Reduced delays when another app is busy while focusing or moving windows.
+
+## 中文
+
+- 提升了跨应用切换窗口、点击标签栏图标与布局动画的响应速度。
+- 减少了其他应用繁忙时切换焦点或移动窗口的卡顿与延迟。
+
 ## beta.20261207.1
 
 ## English
