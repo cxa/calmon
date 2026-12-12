@@ -1,5 +1,15 @@
 # Release Notes
 
+## beta.20261213.0
+
+## English
+
+- Fixed an issue where the previous desktop’s window highlight could briefly appear when switching Spaces on the same display.
+
+## 中文
+
+- 修复了在同一台显示器上切换空间时，上一桌面的窗口高亮边框短暂闪现的问题。
+
 ## beta.20261212.0
 
 ## English

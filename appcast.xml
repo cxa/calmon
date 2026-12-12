@@ -5,6 +5,21 @@
     <link>https://lazyapps.com/calmon/</link>
     <description>Calmon beta updates</description>
     <item>
+      <title>Calmon beta.20261213.0</title>
+      <pubDate>Sun, 13 Dec 2026 01:03:36 +0800</pubDate>
+      <sparkle:version>2612.13.0</sparkle:version>
+      <sparkle:shortVersionString>beta.20261213.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">## English
+
+- Fixed an issue where the previous desktop’s window highlight could briefly appear when switching Spaces on the same display.
+
+## 中文
+
+- 修复了在同一台显示器上切换空间时，上一桌面的窗口高亮边框短暂闪现的问题。</description>
+      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261213.0/calmon-beta.20261213.0.dmg" length="10279222" type="application/octet-stream" sparkle:edSignature="32zeHdWpeYiJC+bJJsN/Atb0/bYK7WnCd+UYeGdBqXVmVuvXz+pLH68cdUfZXM7qDkamumsVAOihUFB6JIIqDw==" />
+    </item>
+    <item>
       <title>Calmon beta.20261212.0</title>
       <pubDate>Sat, 12 Dec 2026 01:48:31 +0800</pubDate>
       <sparkle:version>2612.12.0</sparkle:version>
@@ -69,21 +84,6 @@
 
 - 修复了 Calmon 在午夜刷新日历图标时可能崩溃的问题。</description>
       <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261206.0/calmon-beta.20261206.0.dmg" length="10111927" type="application/octet-stream" sparkle:edSignature="8K1jXlFN4gr8UhFcoP7dk+01T+GoTxTZg9UO0Y+B1dEJQNufl1+CPHEiZeEXYgU0LouBMaNKWveQhsZ2MjsrAQ==" />
-    </item>
-    <item>
-      <title>Calmon beta.20261205.0</title>
-      <pubDate>Sat, 05 Dec 2026 20:43:52 +0800</pubDate>
-      <sparkle:version>2612.5.0</sparkle:version>
-      <sparkle:shortVersionString>beta.20261205.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="markdown">## English
-
-- Fixed an issue where the tab bar and Pin Deck showed dark app icons at night while the Dock still showed light icons. They now use the same light or dark icon style as the Dock.
-
-## 中文
-
-- 修复了夜间 Dock 仍显示浅色图标时，标签栏和 Pin Deck 却显示深色应用图标的问题。现在两处的图标亮暗会跟 Dock 保持一致。</description>
-      <enclosure url="https://github.com/cxa/calmon/releases/download/vbeta.20261205.0/calmon-beta.20261205.0.dmg" length="10108853" type="application/octet-stream" sparkle:edSignature="yguUiOZMBLaMLsSt+fqwtahSACNvW7DJevXh3xGuOZC69mOylKpL/x+ybx9Ex5/08h0saIeVTHh9ZP+UtzRcAw==" />
     </item>
   </channel>
 </rss>
